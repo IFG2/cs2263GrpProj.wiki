@@ -1,5 +1,5 @@
-# Part 1 - Team Formation
 Opened: Monday, September 27, 2021, 12:00 AM
+
 Due: Sunday, October 3, 2021, 11:00 PM
 
 ## Part 1 - Team Meet and Greet
