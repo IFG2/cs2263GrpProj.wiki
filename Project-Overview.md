@@ -20,7 +20,7 @@ The following is the Minimum Viable Product for a game of Acquire
 ## Project Breakdown
 This project will be broken down into 6 parts:
 - [Part 1 - Team Formation](https://github.com/IFG2/cs2263GrpProj/wiki/Part-1---Team-Formation)
-- Part 2 - Planning and Specification
+- [Part 2 - Planning and Specification](https://github.com/IFG2/cs2263GrpProj/wiki/Part-2---Planning-and-Specification)
 - Part 3 - Design and Initial Implementation
 - Part 4 - Implementation and Test
 - Part 5 - Release and Deploy
