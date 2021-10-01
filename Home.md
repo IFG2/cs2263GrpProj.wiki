@@ -22,7 +22,13 @@ Team Roles:
 - A Person in charge of build (Parts 3 - 5)
     - Kaiden
 
-Communication Methods: Given that this is an online project you will need to have a plan to address the following:
+Communication Methods: 
+
+- Team Meeting Schedule (need a minimum of 2 meetings scheduled per week)
+    - 30 min before class MW(maybe F)
+- Who will be responsible for taking notes during team meetings
+    - Paul
+
 - How will the team hold meetings?
     - In person
     - Discord communication
