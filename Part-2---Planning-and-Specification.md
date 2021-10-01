@@ -1,5 +1,5 @@
-# Part 2 - Planning and Specification
 Opens: Monday, October 4, 2021, 12:00 AM
+
 Due: Sunday, October 17, 2021, 11:00 PM
 
 ## Use Cases
