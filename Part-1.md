@@ -47,5 +47,5 @@ Due: Sunday, October 3, 2021, 11:00 PM
             - How will the team assign tasks during the project execution?
             - How will the team resolve disputes between team members?
 
-## Submission:
+## Submission
 - For this assignment, you will simply need to submit the URL for your Team's Organization on GitHub.
