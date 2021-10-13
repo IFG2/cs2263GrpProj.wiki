@@ -87,4 +87,6 @@
 | 1. Player identifies unplayable tiles. |                                                                                                                                    |
 |                                        | 2. System confirms unplayable tile and removes tile from player's hand. System then instructs player to draw a new tile and exits. |
 
+# Use Case Diagram
 
+![alt text](/images/UseCaseDiagram.png)
