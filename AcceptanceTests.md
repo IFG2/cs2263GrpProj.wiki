@@ -3,29 +3,40 @@
 ## Use Case #1: Initial Game Setup
 ### Example #1
 #### GIVEN:
-example text
+Initiator wants to start a game.
 #### WHEN:
-example text
+Initiator chooses number of players.
+##### AND
+Each player draws a tile to decide starting player.
+#### AND 
+Each player draws 6 tiles to put in hand.
 #### THEN:
-example text
+Bank distributes starting cash.
+##### AND
+System decides which player starts.
+##### AND
+System puts drawn tiles into player hand.
 
 ## Use Case #2: Draw Tile
-### Example #1
 #### GIVEN:
-example text
+Player has >6 tiles in their hand.
 #### WHEN:
-example text
+Player requests to draw a new tile.
 #### THEN:
-example text
+System distributes a tile.
 
 ## Use Case #3: Play Tile
 ### Example #1
 #### GIVEN:
-example text
+Chosen tile is valid.
 #### WHEN:
-example text
+Player choose tile to play.
 #### THEN:
-example text
+System puts tile on board
+##### AND
+System checks if new chain is started.
+##### AND
+System checks if merge is needed.
 
 ## Use Case #4: Found Corporation
 ### Example #1

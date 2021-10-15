@@ -89,4 +89,4 @@
 
 # Use Case Diagram
 
-![alt text](/images/UseCaseDiagram.png)
+![alt text](images/UseCaseDiagram.png)
