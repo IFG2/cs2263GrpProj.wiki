@@ -68,27 +68,39 @@ example text
 ## Use Case #7: Buy Stock
 ### Example #1
 #### GIVEN:
-example text
+After player has played a tile.
 #### WHEN:
-example text
-#### THEN:
-example text
+Player picks stock to buy.
+#### AND:
+System checks if stock is available.
+#### AND: 
+System determines price of stock.
+#### AND:
+Player picks 3 or less stocks to buy.
+#### BUT:
+If player doesn't have the money to buy stocks return nothing.
+#### THEN: 
+Player receives the purchased stocks.
 
 ## Use Case #8: Sell Stock
 ### Example #1
 #### GIVEN:
-example text
+Once a corporation merger has started.
 #### WHEN:
-example text
+Player picks stock and the number of stocks to sell.
+#### AND: 
+System determines price of the stock.
 #### THEN:
-example text
+Player receives money based on the sell price and number of stocks sold.
 
 ## Use Case #9: Unplayable Tile
 ### Example #1
 #### GIVEN:
-example text
+At the end of a player's turn.
 #### WHEN:
-example text
+Player checks for any permanently unplayable tiles.
+#### AND:
+The player then may discard the unplayable tiles.
 #### THEN:
-example text
+Player draws an amount of tiles equal to how many they discarded.
 
