@@ -39,56 +39,72 @@ System checks if new chain is started.
 System checks if merge is needed.
 
 ## Use Case #4: Found Corporation
-### Example #1
+### A player can found a corporation
 #### GIVEN:
-example text
+Player has a tile to place.
 #### WHEN:
-example text
+The Player places a tile connecting two or more other tiles.
 #### THEN:
-example text
+The Player chooses from among unselected corporations to place atop
+one of the tiles they just connected, forming that corporation.
 
 ## Use Case #5: Merge Chain
-### Example #1
+### A player has triggered a merge
 #### GIVEN:
-example text
+The Player has a tile to place.
 #### WHEN:
-example text
+They place a legal tile between two or more non-safe corporations.
 #### THEN:
-example text
+The corporation(s) with fewer tiles become merged with the larger 
+connecting corporation.
 
 ## Use Case #6: Merger Stock Disposal
-### Example #1
+### A player has defunct stocks to trade
 #### GIVEN:
-example text
+They have defunct stocks they want to exchange.
 #### WHEN:
-example text
+A merge has just occurred.
 #### THEN:
-example text
+In order of the merge-maker then moving clock-wise,
+each play may trade any number of sets of two defunct stocks into 
+the bank and receive one stock of the newly merged corporation.
 
 ## Use Case #7: Buy Stock
 ### Example #1
 #### GIVEN:
-example text
+After player has played a tile.
 #### WHEN:
-example text
-#### THEN:
-example text
+Player picks stock to buy.
+#### AND:
+System checks if stock is available.
+#### AND: 
+System determines price of stock.
+#### AND:
+Player picks 3 or less stocks to buy.
+#### BUT:
+If player doesn't have the money to buy stocks return nothing.
+#### THEN: 
+Player receives the purchased stocks.
 
 ## Use Case #8: Sell Stock
 ### Example #1
 #### GIVEN:
-example text
+Once a corporation merger has started.
 #### WHEN:
-example text
+Player picks stock and the number of stocks to sell.
+#### AND: 
+System determines price of the stock.
 #### THEN:
-example text
+Player receives money based on the sell price and number of stocks sold.
 
 ## Use Case #9: Unplayable Tile
 ### Example #1
 #### GIVEN:
-example text
+At the end of a player's turn.
 #### WHEN:
-example text
+Player checks for any permanently unplayable tiles.
+#### AND:
+The player then may discard the unplayable tiles.
 #### THEN:
-example text
+Player draws an amount of tiles equal to how many they discarded.
 
