@@ -39,31 +39,35 @@ System checks if new chain is started.
 System checks if merge is needed.
 
 ## Use Case #4: Found Corporation
-### Example #1
+### A player can found a corporation
 #### GIVEN:
-example text
+Player has a tile to place.
 #### WHEN:
-example text
+The Player places a tile connecting two or more other tiles.
 #### THEN:
-example text
+The Player chooses from among unselected corporations to place atop
+one of the tiles they just connected, forming that corporation.
 
 ## Use Case #5: Merge Chain
-### Example #1
+### A player has triggered a merge
 #### GIVEN:
-example text
+The Player has a tile to place.
 #### WHEN:
-example text
+They place a legal tile between two or more non-safe corporations.
 #### THEN:
-example text
+The corporation(s) with fewer tiles become merged with the larger 
+connecting corporation.
 
 ## Use Case #6: Merger Stock Disposal
-### Example #1
+### A player has defunct stocks to trade
 #### GIVEN:
-example text
+They have defunct stocks they want to exchange.
 #### WHEN:
-example text
+A merge has just occurred.
 #### THEN:
-example text
+In order of the merge-maker then moving clock-wise,
+each play may trade any number of sets of two defunct stocks into 
+the bank and receive one stock of the newly merged corporation.
 
 ## Use Case #7: Buy Stock
 ### Example #1
