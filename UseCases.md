@@ -1,8 +1,6 @@
-# Use Cases
+# Game setup
 
-## Game setup
-
-### Use Case #1: Initial Game Setup
+## Use Case #1: Initial Game Setup
 | Actions performed by game initiator         | Actions performed by player         | Responses from system                                                                                                             |
 |---------------------------------------------|-------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
 | 1. Game initiator starts game.              |                                     |                                                                                                                                   |
@@ -17,14 +15,14 @@
 |                                             | 10. Each player draws 6 more tiles. |                                                                                                                                   |
 |                                             |                                     | 11. System places each player's tiles in their hand.                                                                              |
 
-## Game Play
+# Game Play
 
-### Use Case #2: Draw Tile
+## Use Case #2: Draw Tile
 | Actions performed by player        | Responses from system                                                          |
 |------------------------------------|--------------------------------------------------------------------------------|
 | 1. Player requests to draw a tile. |                                                                                |
 |                                    | 2. System checks number of tiles in player's hand. If >6, distribute new tile. |
-### Use Case #3: Play Tile
+## Use Case #3: Play Tile
 | Actions performed by player     | Responses from system                                                                                                                                  |
 |---------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1. Player chooses tile to play. |                                                                                                                                                        |
@@ -32,7 +30,7 @@
 |                                 | 3. System checks if tile starts new chain. If yes, INITIATE USE CASE "Found Corporation". If no, continue.                                              |
 |                                 | 4. System checks if merge is needed. If yes, INITIATE USE CASE "Merge chain". If no, exit.                                                             |
 
-### Use Case #4: Found Corporation
+## Use Case #4: Found Corporation
 | Actions performed by player   | Responses from system                                                                                           |
 |-------------------------------|-----------------------------------------------------------------------------------------------------------------|
 |                               | 1. System checks number of corporations in play. If <6, system prompts player to choose hotel name. If 6, exit. |
@@ -40,7 +38,7 @@
 |                               | 3. System assigns hotel name to chain.                                                                          |
 |                               | 4. Bank (system) awards "founder's stock" to player, then exits.                                                |
 
-### Use Case #5: Merge Chain
+## Use Case #5: Merge Chain
 | Actions performed by player               | Responses from system                                                                                                                                                       |
 |-------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |                                           | 1. System outputs chains and size involved in merge.                                                                                                                        |
@@ -53,14 +51,14 @@
 |                                           | 8. If only one stockholder in merged chain, holder receives both first and second holder bonuses.                                                                           |
 |                                           | 9. Bank (system) pays bonuses to identified players.                                                                                                                        |
 
-### Use Case #6: Merger Stock Disposal
+## Use Case #6: Merger Stock Disposal
 | Actions performed by player                 | Responses from system                                                                                                                                                                                                                               |
 |---------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |                                             | 1. System prompts player to hold, sell, or trade stock in merged chain.                                                                                                                                                                             |
 | 2. Player identifies hold, sell, or trade.  |                                                                                                                                                                                                                                                     |
 |                                             | 3. If player holds, display choice and exit. If sell, bank (system) removes stock from player's holdings and distributes appropriate money and exits. If trade, system removes old stock from player and distributes new stock to player and exits. |
 
-### Use Case #7: Buy Stock
+## Use Case #7: Buy Stock
 | Actions performed by player                        | Responses from system                                                                                                              |
 |----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 |                                                    | 1. System notes how many stocks have been purchased within player turn.                                                            |
@@ -72,16 +70,7 @@
 |                                                    | 6. System determines price of stock purchase.                                                                                      |
 |                                                    | 7. Bank (system) checks if player has sufficient funds. If yes, system distributes stock tp player. If no, display error and exit. |
 
-### Use Case #8: Sell Stock
-| Actions performed by player                   | Responses from system                                                                                |
-|-----------------------------------------------|------------------------------------------------------------------------------------------------------|
-| 1. Player identifies stock to be sold.        |                                                                                                      |
-|                                               | 2. System determines price of stock. System outputs stock price and prompts player for stock number. |
-| 3. Player inputs number of stocks to be sold. |                                                                                                      |
-|                                               | 4. System determines price of stock sale.                                                            |
-|                                               | 5. Bank (system) removes number of stock identified in sale. Bank distributes sale price of stocks.  |
-
-### Use Case #9: Unplayable Tile
+## Use Case #8: Unplayable Tile
 | Actions performed by player            | Responses from system                                                                                                              |
 |----------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
 | 1. Player identifies unplayable tiles. |                                                                                                                                    |
@@ -89,4 +78,4 @@
 
 # Use Case Diagram
 
-![alt text](images/UseCaseDiagram.png)
+![alt text](images/UseCaseDiagramV2.png)
