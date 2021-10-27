@@ -61,12 +61,11 @@
 ## Use Case #7: Buy Stock
 | Actions performed by player                        | Responses from system                                                                                                              |
 |----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|
-|                                                    | 1. System notes how many stocks have been purchased within player turn.                                                            |
-| 2. Player identifies stock to be purchased.        |                                                                                                                                    |
-|                                                    | 3. System checks if chain stock is available for purchase.                                                                         |
+| 1. Player identifies stock to be purchased.        |                                                                                                                                    |
+|                                                    | 2. System checks if chain stock is available for purchase.                                                                         |
 |                                                    | 3. System determines price of stock. System outputs stock price and prompts player for stock number.                               |
 | 4. Player inputs number of stocks to be purchased. |                                                                                                                                    |
-|                                                    | 5. System confirms player stock trading does not exceed 3 stocks per turn. If >3, display error and exit.                          |
+|                                                    | 5. System notes how many stocks have been purchased within player turn. If >3, display error and exit.                             |
 |                                                    | 6. System determines price of stock purchase.                                                                                      |
 |                                                    | 7. Bank (system) checks if player has sufficient funds. If yes, system distributes stock tp player. If no, display error and exit. |
 
