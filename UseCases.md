@@ -68,7 +68,7 @@
 | 4. Player inputs number of stocks to be purchased. |                                                                                                                                    |
 |                                                    | 5. System confirms player stock trading does not exceed 3 stocks per turn. If >3, display error and exit.                          |
 |                                                    | 6. System determines price of stock purchase.                                                                                      |
-|                                                    | 7. Bank (system) checks if player has sufficient funds. If yes, system distributes stock tp player. If no, display error and exit. |
+|                                                    | 7. Bank (system) checks if player has sufficient funds. If yes, system distributes stock to player. If no, display error and exit. |
 
 ## Use Case #8: Unplayable Tile
 | Actions performed by player            | Responses from system                                                                                                              |
