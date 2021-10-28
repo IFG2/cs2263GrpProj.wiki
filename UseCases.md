@@ -75,6 +75,24 @@
 | 1. Player identifies unplayable tiles. |                                                                                                                                    |
 |                                        | 2. System confirms unplayable tile and removes tile from player's hand. System then instructs player to draw a new tile and exits. |
 
+## Use Case #9: Save Game
+| Actions performed by player         | Responses from system                                       |
+|-------------------------------------|-------------------------------------------------------------|
+| 1. Player chooses to save the game. |                                                             |
+|                                     | 2. System requests filename to save as.                     |
+| 3. Player provides filename.        |                                                             |
+|                                     | 4. System attempts to create file. If fail, then exit.      |
+|                                     | 5. System writes as json file structure and returns status. |
+
+## Use Case #10: Load Game
+| Actions performed by player                | Responses from system                                    |
+|--------------------------------------------|----------------------------------------------------------|
+| 1. Player chooses to load a previous game. |                                                          |
+|                                            | 2. System prompts for filename.                          |
+| 3. Player provides filename.               |                                                          |
+|                                            | 4. System checks if file exists. If fail, then exit.     |
+|                                            | 5. System reads json file structure and returns game UI. |
+
 # Use Case Diagram
 
-![alt text](images/UseCaseDiagramV2.png)
+![alt text](images/UseCaseDiagramV3.png)
