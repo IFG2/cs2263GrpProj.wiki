@@ -21,14 +21,14 @@ PLACEHOLDER
 ### Main Menu
 ![Main Menu of Acquire](images/MainMenu.PNG)
 ### Exit Menu
-![Exit Menu of Acquire](images/Exit.png)
+![Exit Menu of Acquire](images/Exit.PNG)
 ### Board
-![Board UI](images/Board.png)
+![Board UI](images/Board.PNG)
 ### Buy
-![Buying Stock](images/BuyStock.png)
+![Buying Stock](images/BuyStock.PNG)
 ### Merge
-![Merging Corporations](images/Merge.png)
+![Merging Corporations](images/Merge.PNG)
 ### Sell
-![Selling Stock](images/SellStock.png)
+![Selling Stock](images/SellStock.PNG)
 ### Trade
-![Trading Stock](images/TradeStock.png)
+![Trading Stock](images/TradeStock.PNG)
