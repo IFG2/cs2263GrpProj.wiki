@@ -16,6 +16,13 @@
 PLACEHOLDER
 ![alt text](images/ClassDiagram.png)
 
+### Design Patterns
+#### Facade
+We use the 'Handler' class as a facade to unify all the other classes and so the user cannot interact directly with the subsystem.
+### Singleton
+The 'UserInterface' class will be a singleton so the other classes cannot be changed from outside the user interface.
+### Cohesion and Coupling?
+
 ## UI Design
 
 ### Main Menu
