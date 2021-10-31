@@ -19,7 +19,7 @@ PLACEHOLDER
 ## UI Design
 
 ### Main Menu
-![Main Menu of Acquire](images/MainMenu.png)
+![Main Menu of Acquire](images/MainMenu.PNG)
 ### Exit Menu
 ![Exit Menu of Acquire](images/Exit.png)
 ### Board
