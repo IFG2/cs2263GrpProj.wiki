@@ -13,15 +13,15 @@
 
 ## Implementation Class Diagram
 
-PLACEHOLDER
-![alt text](images/ClassDiagram.png)
+![alt text](images/implemClassDiagram.png)
 
 ### Design Patterns
 #### Facade
 We use the 'Handler' class as a facade to unify all the other classes and so the user cannot interact directly with the subsystem.
-### Singleton
+#### Singleton
 The 'UserInterface' class will be a singleton so the other classes cannot be changed from outside the user interface.
-### Cohesion and Coupling?
+#### Iterator
+We will use the iterator pattern to traverse our various lists, including the stocks (of each player), hand, and board. 
 
 ## UI Design
 
