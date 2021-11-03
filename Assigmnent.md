@@ -122,11 +122,11 @@ Once you have completed the UI design, add your images to the **Design** page of
 ## Submission
 Again, there is nothing to submit. Everything is to be found in the wiki for your project's repository.
 
-#Part 4 - Implementation and Test
+# Part 4 - Implementation and Test
 Opened: Monday, November 1, 2021, 12:00 AM
 Due: Sunday, November 14, 2021, 11:00 PM
 
-##Get Your Project Setup
+## Get Your Project Setup
 If you haven't already done so, you need to setup your project to use the concepts we have been discussing all the way through this course, at a minimum, I would setup the following items:
 - Initialize the project as a Git repo on your local machines
 - Initialize the project to use GitFlow
@@ -139,7 +139,7 @@ If you haven't already done so, you need to setup your project to use the concep
     - I would suggest using Guava for access to collections (as it is just a good idea)
     - I would suggest using Jacoco for evaluating your testing code coverage
 
-##Implement and Test
+## Implement and Test
 At this point your designs should be ready for implementation. Here is my suggestion: rather than jumping directly into it and attempting to implement everything all at once. I would order your use cases by importance. Importance can be considered identified based on dependency between your use cases. That is, does one use case provide functionality that another needs (i.e., login is required before I can start adding lists for a user, register is needed before I can login). Thinking through this will then inform you of what should be implemented first. Once you have the order down, I would then divide the work up into a set of tasks. The basic (but not all of the tasks) for a given use case would be Implementation and Testing. I would suggest that you identify N use cases to implement and test, where N is the number of team members. Each team member creates a feature for their implementation and starts the work. This may seem daunting as you may identify a single item as the only truly independent use case to work on. Don't let that stop you, to get around this you may need to "stub" out some classes/methods so that your code will work. As each use case is developed, the stubbed out code will become real code and things will begin to work correctly. As a final note, you should be implementing your UI as part of your features, so having a good idea of your UI and how it will be composed will be something to think about. I might suggest breaking down your implementation tasks into sub-components of the Model-View-Controller architecture (see chapter 12 for more details).
 
 The goal is to a basic working version of the program completed. This means that you have completed implementation of the following:
@@ -152,5 +152,5 @@ As you near the end of this part of the project, you will need to be getting you
 
 **So this is a lot to get done in 3 weeks, but if you are diligent, divide up your tasks appropriately you should be able to achieve it. Don't forget about the release. If there is no release, then there is no grade!!!**
 
-##Submission
+## Submission
 I will grade your repo based on a tagged release with the name "v1.0.0". With that being said, I will not grade release v1.0.1 or v0.9.9 or anything else not exactly named "v1.0.0" additionally, I will check the date and time of the release. Just like with homework, I will not accept a release date greater than exactly 11:00 PM April 4, 2021. Anytime after that and it will be considered a zero. Furthermore, just because you have code in your develop or master/main branch does not mean I will look at it. **If the code was not specifically tagged with the release name "v1.0.0" it will not be reviewed.** One last note, I will be looking at the log to determine who checked code in, as I expect that every single member of the team contributes source code to the project, this will factor into your individual score on the project (this is still a computer science course after all).
