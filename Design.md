@@ -1,6 +1,6 @@
 ## Sequence Diagrams
 
-![alt text](images/seq1.png)
+![alt text](images/seq1V2.png)
 ![alt text](images/seq2.png)
 ![alt text](images/seq3.png)
 ![alt text](images/seq4.png)
@@ -13,9 +13,10 @@
 
 ## Implementation Class Diagram
 
-![alt text](images/implemClassDiagramV3.png)
+![alt text](images/implemClassDiagramV4.png)
 
 ### Design Patterns
+
 #### Facade
 We use the 'Handler' class as a facade to unify all the other classes and so the user cannot interact directly with the subsystem.
 #### Singleton
