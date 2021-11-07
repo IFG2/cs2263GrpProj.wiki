@@ -1,7 +1,7 @@
 ## Sequence Diagrams
 
 ![alt text](images/seq1V2.png)
-![alt text](images/seq2.png)
+![alt text](images/seq2V2.png)
 ![alt text](images/seq3.png)
 ![alt text](images/seq4.png)
 ![alt text](images/seq5.png)
@@ -13,7 +13,7 @@
 
 ## Implementation Class Diagram
 
-![alt text](images/implemClassDiagramV4.png)
+![alt text](images/implemClassDiagramV5.png)
 
 ### Design Patterns
 
