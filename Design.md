@@ -2,18 +2,18 @@
 
 ![alt text](images/seq1V2.png)
 ![alt text](images/seq2V2.png)
-![alt text](images/seq3.png)
+![alt text](images/seq3V2.png)
 ![alt text](images/seq4.png)
 ![alt text](images/seq5.png)
 ![alt text](images/seq6.png)
 ![alt text](images/seq7v2.png)
 ![alt text](images/seq8.png)
-![alt text](images/seq9.png)
-![alt text](images/seq10.png)
+![alt text](images/seq9V2.png)
+![alt text](images/seq10V2.png)
 
 ## Implementation Class Diagram
 
-![alt text](images/implemClassDiagramV5.png)
+![alt text](images/implemClassDiagramV6.png)
 
 ### Design Patterns
 
