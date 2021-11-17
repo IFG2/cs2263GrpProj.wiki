@@ -158,7 +158,8 @@ I will grade your repo based on a tagged release with the name "v1.0.0". With th
 # Part 5 - Release and Deploy
 Opened: Monday, November 15, 2021, 12:00 AM
 Due: Sunday, December 5, 2021, 11:00 PM
-Finish Your Project
+
+## Finish Your Project
 This component of the project is where you finish any work that was not done in the last section. That is you need to complete the remaining features, tests, and documentation. You will also need to get the project to a state where it can be compiled and ran from outside the IDE. Once all of that is done, you need to complete another release called **v1.1.0**.
 
 ## Project Demo
