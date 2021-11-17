@@ -154,3 +154,22 @@ As you near the end of this part of the project, you will need to be getting you
 
 ## Submission
 I will grade your repo based on a tagged release with the name "v1.0.0". With that being said, I will not grade release v1.0.1 or v0.9.9 or anything else not exactly named "v1.0.0" additionally, I will check the date and time of the release. Just like with homework, I will not accept a release date greater than exactly 11:00 PM April 4, 2021. Anytime after that and it will be considered a zero. Furthermore, just because you have code in your develop or master/main branch does not mean I will look at it. **If the code was not specifically tagged with the release name "v1.0.0" it will not be reviewed.** One last note, I will be looking at the log to determine who checked code in, as I expect that every single member of the team contributes source code to the project, this will factor into your individual score on the project (this is still a computer science course after all).
+
+# Part 5 - Release and Deploy
+Opened: Monday, November 15, 2021, 12:00 AM
+Due: Sunday, December 5, 2021, 11:00 PM
+Finish Your Project
+This component of the project is where you finish any work that was not done in the last section. That is you need to complete the remaining features, tests, and documentation. You will also need to get the project to a state where it can be compiled and ran from outside the IDE. Once all of that is done, you need to complete another release called **v1.1.0**.
+
+## Project Demo
+Once your project is complete, or you are near the end of the semester, you need to create a demo presentation of your project. This consists of the following:
+
+A video presentation of your project (max time is 10 minutes, minimum time is 8 minutes)
+- Each team member must speak during the presentation
+- You should show off the key features of your program
+- For each key feature, I would show how you went from design to implementation
+- In addition, I would show a demo of the feature, but I would prerecord that and include it in the presentation.
+Your video presentation should be uploaded to a video sharing service (i.e., youtube or the like) and a link to it included in your submission.
+
+## Submission
+I will grade your repo based on a tagged release with the name "v1.1.0". With that being said, I will not grade release v1.0.1 or v0.9.9 or anything else not exactly named "v1.1.0" additionally, I will check the date and time of the release. Just like with homework, I will not accept a release date greater than exactly 11:00 PM April 25, 2021. Anytime after that and it will be considered a zero. Furthermore, just because you have code in your develop or master/main branch does not mean I will look at it. **If the code was not specifically tagged with the release name "v1.1.0" it will not be reviewed**. One last note, I will be looking at the log to determine who checked code in, as I expect that every single member of the team contributes source code to the project, this will factor into your individual score on the project (this is still a computer science course after all). **Additionally, don't forget to provide a link to your video presentation in the text field for this submission**.
